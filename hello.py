@@ -1,4 +1,4 @@
 print("Hello, GitHub!")
 
-name = "remya"
+name = "rya"
 print("Welcome,", name)
